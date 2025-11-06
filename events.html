@@ -1,300 +1,247 @@
-
-  <head>
-    
+<!DOCTYPE html>
+<html lang="en">
+<head>
     <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Dreamers Catalog</title>
-  
-   <link rel="stylesheet" href="stylesevents.css" type="text/css">
 
-<link href="https://fonts.cdnfonts.com/css/ysabeau-sc" rel="stylesheet"> 
-
-<style> @import url('https://fonts.cdnfonts.com/css/ysabeau-sc'); </style>
-
-<link href="https://fonts.cdnfonts.com/css/romero" rel="stylesheet"> 
-
-
-<style> @import url('https://fonts.cdnfonts.com/css/romero'); </style> 
-
-<link href="https://fonts.cdnfonts.com/css/roboto-condensed" rel="stylesheet"> 
-
-
-<style> @import url('https://fonts.cdnfonts.com/css/roboto-condensed'); </style>
-
-
-   </head>
-  <body>
-
-<a href="index.html"><h1>
-  Fresno Discovery Center
-</h1></a>
-
-
-
-
-
-
-
-<nav role="navigation" class="primary-navigation">
-  <ul>
-    <li><a href="#">About &dtrif;</a>
-       <ul class="dropdown">
-        <li><a href="#">Meet the Staff</a></li>
-        <li><a href="#">History</a></li>
-         <li><a href="contacts.html">Contacts</a></li>
-        <li><a href="#">Policies</a></li>
-      </ul>
-    </li>
-    <li><a href="events.html">Events &dtrif;</a>
-      <ul class="dropdown">
-        <li><a href="#">Cafe Scientifique</a></li>
-        <li><a href="#">Eggfest</a></li>
-        <li><a href="#">Tricks & Treats</a></li>
-        <li><a href="#">Birthday Parties</a></li>
-      </ul>
-    </li>
-    <li><a href="#">Join & Support &dtrif;</a>
+    <link rel="stylesheet" href="stylesevents.css" type="text/css">
+    <link href="https://fonts.cdnfonts.com/css/ysabeau-sc" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/romero" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/roboto-condensed" rel="stylesheet">
+    <!-- Simple in-page CSS to fix main issues. Move these rules to your CSS file later! -->
+    <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+        font-family: 'Roboto Condensed', Arial, sans-serif;
+        margin: 0; padding: 0; background: #fafbff;
+        color: #222;
+        min-height: 100vh;
+    }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, h6 { margin: .5em 0; }
+    h1 { font-family: 'Ysabeau SC', Arial, sans-serif; font-size: 2.4rem; }
+    nav.primary-navigation { background: #33539E; }
+    nav.primary-navigation ul { display: flex; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; }
+    nav.primary-navigation > ul > li { position: relative; }
+    nav.primary-navigation a { display: block; padding: 18px 24px; color: #fff; }
+    nav.primary-navigation .dropdown {
+        display: none;
+        position: absolute;
+        background: #5d77c1;
+        min-width: 190px;
+        z-index: 2;
+        padding: 0;
+    }
+    nav.primary-navigation li:hover > .dropdown { display: block; }
+    nav.primary-navigation .dropdown li a { padding: 12px 18px; color: #fff; }
+    /* Responsive nav */
+    @media(max-width: 700px) {
+        nav.primary-navigation ul { flex-direction: column; }
+    }
+    main {
+        width: 96%; max-width: 1200px; margin: 22px auto; background: #fff; padding: 24px 18px; box-shadow: 0 4px 20px #0001;
+    }
+    .event-gallery ul { display: flex; flex-wrap: wrap; gap: 22px; justify-content: center; padding: 0; margin: 0;}
+    .event-gallery li { list-style: none; }
+    button.flyer-btn { background: none; border: none; padding: 0; cursor: pointer; }
+    img.flyers, img.animals, img.birthday {
+        display: block;
+        max-width: 260px;
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 2px 16px #3332;
+        transition: transform .1s;
+    }
+    img.flyers:hover { transform: scale(1.04); }
+    section.event-info { margin: 36px 0; }
+    .event-listing { margin-bottom: 32px; }
+    section.birthday-section {
+        display: flex; flex-wrap: wrap; align-items: flex-start;
+        gap: 30px; margin: 32px 0;
+        background: #f6f8fc;
+        border-radius: 12px;
+        padding: 2em;
+    }
+    .BdayBubble1 { flex: 3 1 300px; }
+    .birthday { flex: 2 1 180px; min-width: 120px; }
+    .Rbutton { margin: 20px 0;}
+    .Policy1B, .Policy1BA { margin: 0.5em 0; font-size: 0.98em; }
+    .disc {
+        background: #d7e3f7; margin-top: 44px; padding: 2em 1em 1em 1em; border-radius: 14px; font-size: 1.06em;
+    }
+    .media { display: flex; gap: 12px; }
+    .media img.socials { width: 38px; height: auto; }
+    .hours ul { list-style: none; padding: 0; margin: 0; }
+    @media (max-width: 900px) {
+        section.birthday-section { flex-direction: column; align-items: stretch; }
+        .birthday { margin: 0 auto; }
+    }
+    </style>
+</head>
+<body>
+    <a href="index.html"><h1>Fresno Discovery Center</h1></a>
+    <nav role="navigation" class="primary-navigation">
+      <ul>
+        <li><a href="#">About &dtrif;</a>
+           <ul class="dropdown">
+            <li><a href="#">Meet the Staff</a></li>
+            <li><a href="#">History</a></li>
+             <li><a href="contacts.html">Contacts</a></li>
+            <li><a href="#">Policies</a></li>
+          </ul>
+        </li>
+        <li><a href="events.html">Events &dtrif;</a>
+          <ul class="dropdown">
+            <li><a href="#">Cafe Scientifique</a></li>
+            <li><a href="#">Eggfest</a></li>
+            <li><a href="#">Tricks & Treats</a></li>
+            <li><a href="#">Birthday Parties</a></li>
+          </ul>
+        </li>
+        <li><a href="#">Join & Support &dtrif;</a>
+        <ul class="dropdown">
+            <li><a href="#">Sponsorships & Partnerships</a></li>
+            <li><a href="#">Donate</a></li>
+            <li><a href="#">Vendors</a></li>
+            <li><a href="#">Membership</a></li>
+            <li><a href="#">Best of CenCal</a></li>
+          </ul>
+        </li>
+        <li><a href="#">Educational Programs  &dtrif;</a>
     <ul class="dropdown">
-        <li><a href="#">Sponsorships & Partnerships</a></li>
-        <li><a href="#">Donate</a></li>
-        <li><a href="#">Vendors</a></li>
-        <li><a href="#">Membership</a></li>
-               <li><a href="#">Best of CenCal</a></li>
+            <li><a href="#">Steam Program</a></li>
+            <li><a href="#">Book a Field Trip</a></li>
+          </ul>
+        </li>
       </ul>
-    </li>
-    <li><a href="#">Educational Programs  &dtrif;</a>
-<ul class="dropdown">
-        <li><a href="#">Steam Program</a></li>
-        <li><a href="#">Book a Field Trip</a></li>
-      </ul>
-    </li>
-  </ul>
-</nav>
-
-
-
-<div class= "main">
-<h2>Events</h2>
-<p>Check out the amazing events we have going on this year! Below, you will find information about our annual events, as well as other events we host or participate in at Fresno Discovery Center. Click the event images for more details.</p>
-</div>
-
-</div>
-
-
-<div class="pics">
-<ul>
-<li>
-<button id="myButton3">
-<img class="flyers" src="firstsat.jpg-2.avif"></button>
-</li><br><br><br>
-<li>
-<button id="myButton3">
-<img class="flyers" src="Cafe Sci logo.png-3.avif"></button>
-</li><br><br><br><br><br><br><br>
-
-<li>
-<button id="myButton3">
-<img class="flyers" src="b4b5f8_d7fb1cf26e2f460c96a9b916095698df~mv2.png-2.avif"></button>
-</li><br><br><br><br><br><br><br><br>
-
-<li>
-<button id="myButton3">
-<img class="flyers" src="undated.png-2.avif"></button>
-</li><br><br><br><br><br>
-
-<li>
-<button id="myButton3">
-<img class="flyers" src="Copy of Egg Fest (Instagram).png-3.avif"></button>
-</li>
-
-
-
-
-</ul>
-
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div class="one">
-
-
-
-<div class="info">
-
-
-<p><h3>First Saturday
-(Dollar Days)</h3>
-
-<span>Every first Saturday of every month</span><br>
-*Unless otherwise noted*<br>
-Join us for a fun-filled day for the low low cost of $1 per person! 
-Let us know if you are interested in sponsoring this event!<br><br>
-*Members, Veterans, and Active military are always free!
-</p>
-
-
-<p><h3>Cafe Sci</h3>
-
-<span>Every first Tuesday of every month </span><br>
-<em>*Unless otherwise noted*</em><br>
-Fresno Discovery Center, Fresno Chaffee Zoo, and Fresno State's College of Science and Math present Café Scientifique. Café Sci is held on the first Tuesday of every month at 6pm at Tioga Sequioa. Come grab a beer and hear about the latest in science research.
-</p>
-
-<p><h3>May the 4th be With You
-(aka "Star Wars Day")</h3>
-
-<span>Sunday, May 4th, 2025
-10am-2pm </span><br>
-Event Admission included with regular admission to our center. <br>
-<em>Wear a costume & get a free raffle ticket!</em><br>
-A galaxy of fun is landing at Fresno Discovery Center on Sunday, May 4th — and you’re invited!
- 
-Click on the image to view more info about this event.
-</p>
-
-<p><h3>Tricks & Treats</h3>
-
-
-<span>Every Saturday, October 18th, 2025</span> <br>
-Join us for our annual Tricks & Treats event! At this event you will find Candy, Games, Food, and more! Don't miss out! Members always get in free!
-<br>
-Admission: $1
-<br>
-<em>Click on the image for more info about this event</em>
-
-
-</p>
-<p>
-<h3> Eggfest</h3>
-
-
-<span>Saturday, April 12th, 2025</span> <br>
-Join us for our annual EggFest event! You do not want to miss this EGG-tastic event full of food, vendors, games, and more! Members get in free!<br>
-Admission: $1 <br>
-<em>Click on the image for more info about this event</em>
-</p>
-
-</div>
- </div>
-
-
-
-<div class="BdayBubble">
-
-  <div class="BdayBubble1">
-
-  <h2><strong>Birthday Parties</h2></strong>
-<p>Birthday Parties are a piece of cake at the Discovery Center! Easy to plan, a cinch to host and fun for children of all ages, we offer an affordable party package to fit celebrations large or small. All Birthday parties packages include the following with the option to add-on fun, seen in pricing</div>
-  </p></div>
-	  <img class="birthday" src="b4b5f8_3d4a22d692fb49deadea9778887b5774~mv2.png-3.avif">
-
-  <div class="Rbutton">
-<button id="reserve">Reserve Your Date!</button>
-  </div>
-  <div class="P1">
-  <div class="Policy1B">We request that reservations be made at least 2 weeks in advance due to additional staffing requirements.</div>
- 
-  </div>
- 
-  <div class="Info1">
-  <div class="Info1A">
-  <div class="Info1T">Fun At The Museum</div>
-  <div class="Info1B">Your group will go big with play at our museum full of jam-packed interactive, hands-on exhibits, exotic animal encounters, discovery yard, paleontology dig and fish pond. Wrist bands allow full access to the museum. Your visit will be an unforgettable celebration.</div>
-  </div>
-  <div class="Info1P"><img class="animals"  src="31f67c_cea1313be1bd4263bf36a2ca11ac47ad~mv2.jpg-2.avif"></div>
-  </div>
- 
-  <div class="Info1">
-  <div class="Info1A">
-  <div class="Info1T">Private Party Room</div>
-  <div class="Info1B">Your group will have 2 hours in its own party space, including tables and chairs, a kitchen and private restroom. Decorate yourself or pick from one of our themes - we'll provide table cloths and party favors. As the host, you will have access to your party room 30 minutes prior and 30 minutes after your rental for set up and clean up. </div>
-  </div>
-  <div class="Info1P"><img class="animals"  src="31f67c_22a137025d864c22b2a568a0f56f3a15~mv2_d_4160_2340_s_2.jpg-2.avif"></div>
-  </div>
-
-  <div class="P1">
-  <div class="Policy1B">There is an upcharge for facility rentals held outside our regular open hours.</div>
-</div>
-
-  <div class="Info1">
-  <div class="Info1A">
-  <div class="Info1T">Private Animal Encounters</div>
-  <div class="Info1B">For an additional fee, your group has access to a (1) 15 minute private animal encounter with one of our animal specialists and the preference of animal*, or a (1) 20-minute Science Experience with one of our educators held in your party room for your guests.</div>
-  </div>
-  <div class="Info1P"><img class="animals"  src="31f67c_dd5acdbf8b6d438492df9550312583eb~mv2.jpg-2.avif"></div>
-  </div>
- 
-  <div class="P1">
-  <div class="Policy1B">*Preference of animal cannot be guaranteed as they are living creatures but our awesome Animal Care Staff will do their best</div>
-</div>
-
-  <div class="Chart"><img src=""></div>
-
-  <div class="P2">
-  <div class="Policy1BA">Cancellation/Refund Policy:</div>
-
-<div class="Policy1B">Birthday Party fees are non-refundable once the booking has been processed. In case of emergency, the party date can be moved to another available date at the discretion of the Fresno Discovery Center. </div>
- 
-  </div>
-  </div>
-
-
-
-<div class="disc">
-
- <div class="media"> 
-<img class="socials" src="1384063.png">
-<img class="socials" src="yelp-logo-png_seeklogo-423721.png">
-<img class="socials" src="facebook-logo-2019.png">
-</div>
-
-<ul>
-  <li>  <button id="email">Email us</button></li>
-<li><button id="footer">Contact Us</button></li>
-<li><button id="footer">559.251.5533</button></li>
-<li><button id="footer">1944 N. Winery Avenue
-Fresno, CA 93703</button></li>
-</ul>
-
-
-<div class=" hours">
-  <ul> 
-<li> <h7>Hours</h7></li>
-<li>Saturday & Sunday: 9am-2pm</li>
-<li>Monday:9am-2pm</li>
-<li>Tuesday:9am-2pm</li>
-<li>Wednsday:9am-2pm</li>
-<li>Thursday:9am-2pm</li>
-<li>Friday:9am-2pm</li>
-  </ul> 
-  </div>
-
-<h6>Hands-On Exploration · Science Museum · Historical Place</h6>
-<p> © 2025 by The Discovery Center</p>
-
-</div>
-
-
-
-
-
-
-    </body>
+    </nav>
+    <main>
+        <section class="main">
+            <h2>Events</h2>
+            <p>Check out the amazing events we have going on this year! Below, you will find information about our annual events, as well as other events we host or participate in at Fresno Discovery Center. Click images for more info.</p>
+        </section>
+        <section class="event-gallery">
+          <ul>
+            <li>
+                <button class="flyer-btn"><img class="flyers" src="firstsat.jpg-2.avif" alt="First Saturday Flyer"></button>
+            </li>
+            <li>
+                <button class="flyer-btn"><img class="flyers" src="Cafe Sci logo.png-3.avif" alt="Cafe Sci Flyer"></button>
+            </li>
+            <li>
+                <button class="flyer-btn"><img class="flyers" src="b4b5f8_d7fb1cf26e2f460c96a9b916095698df~mv2.png-2.avif" alt="May the 4th Flyer"></button>
+            </li>
+            <li>
+                <button class="flyer-btn"><img class="flyers" src="undated.png-2.avif" alt="Tricks & Treats Flyer"></button>
+            </li>
+            <li>
+                <button class="flyer-btn"><img class="flyers" src="Copy of Egg Fest (Instagram).png-3.avif" alt="Eggfest Flyer"></button>
+            </li>
+          </ul>
+        </section>
+        <section class="event-info">
+          <div class="event-listing">
+            <h3>First Saturday (Dollar Days)</h3>
+            <span>Every first Saturday of every month</span><br>
+            *Unless otherwise noted*<br>
+            Join us for a fun-filled day for the low cost of $1 per person! Let us know if you are interested in sponsoring this event!<br>
+            <strong>*Members, Veterans, and Active military are always free!</strong>
+          </div>
+          <div class="event-listing">
+            <h3>Cafe Sci</h3>
+            <span>Every first Tuesday of every month </span><br>
+            <em>*Unless otherwise noted*</em><br>
+            Fresno Discovery Center, Fresno Chaffee Zoo, and Fresno State's College of Science and Math present Café Scientifique. Café Sci is held on the first Tuesday of every month at 6pm at Tioga Sequoia.
+          </div>
+          <div class="event-listing">
+            <h3>May the 4th be With You ("Star Wars Day")</h3>
+            <span>Sunday, May 4th, 2025, 10am-2pm</span><br>
+            Event Admission included with regular admission. <br>
+            <em>Wear a costume & get a free raffle ticket!</em><br>
+            A galaxy of fun is landing at Fresno Discovery Center on Sunday, May 4th – and you’re invited! <br>
+            Click the event image to view more info.
+          </div>
+          <div class="event-listing">
+            <h3>Tricks & Treats</h3>
+            <span>Saturday, October 18th, 2025</span> <br>
+            Join us for Tricks & Treats! Find candy, games, food, and more! Members always get in free!<br>
+            Admission: $1 <br>
+            <em>Click image for event details.</em>
+          </div>
+          <div class="event-listing">
+            <h3>Eggfest</h3>
+            <span>Saturday, April 12th, 2025</span> <br>
+            Our annual EggFest is full of food, vendors, games, and more! Members get in free!<br>
+            Admission: $1 <br>
+            <em>Click image for event details.</em>
+          </div>
+        </section>
+        <section class="birthday-section">
+          <div class="BdayBubble1">
+            <h2><strong>Birthday Parties</strong></h2>
+            <p>Birthday Parties are a piece of cake at the Discovery Center! Easy to plan, a cinch to host and fun for children of all ages, we offer an affordable party package to fit celebrations large or small.</p>
+            <div class="Rbutton">
+              <button id="reserve">Reserve Your Date!</button>
+            </div>
+            <div class="P1">
+              <div class="Policy1B">We request that reservations be made at least 2 weeks in advance due to additional staffing requirements.</div>
+            </div>
+            <div class="Info1">
+              <div class="Info1T">Fun At The Museum</div>
+              <div class="Info1B">Interactive, hands-on exhibits, animal encounters, discovery yard, paleontology dig, fish pond. Wrist bands included for guests.</div>
+              <div class="Info1P"><img class="animals"  src="31f67c_cea1313be1bd4263bf36a2ca11ac47ad~mv2.jpg-2.avif" alt="Animals"></div>
+            </div>
+            <div class="Info1">
+              <div class="Info1T">Private Party Room</div>
+              <div class="Info1B">2 hours party space (tables, chairs, kitchen, restroom). Decorate yourself or pick a theme!</div>
+              <div class="Info1P"><img class="animals"  src="31f67c_22a137025d864c22b2a568a0f56f3a15~mv2_d_4160_2340_s_2.jpg-2.avif" alt="Party Room"></div>
+            </div>
+            <div class="P1">
+              <div class="Policy1B">There is an upcharge for rentals outside normal open hours.</div>
+            </div>
+            <div class="Info1">
+              <div class="Info1T">Private Animal Encounters</div>
+              <div class="Info1B">Add-on: 15 minute private animal encounter with a specialist, or a 20-minute Science Lab experience.</div>
+              <div class="Info1P"><img class="animals"  src="31f67c_dd5acdbf8b6d438492df9550312583eb~mv2.jpg-2.avif" alt="Animal Encounter"></div>
+            </div>
+            <div class="P1">
+              <div class="Policy1B">*Animal preferences not guaranteed but our staff will do their best!</div>
+            </div>
+            <div class="P2">
+              <div class="Policy1BA">Cancellation/Refund Policy:</div>
+              <div class="Policy1B">Birthday Party fees are non-refundable once the booking has been processed. In an emergency, the party date can be moved to another available date at staff discretion.</div>
+            </div>
+          </div>
+          <img class="birthday" src="b4b5f8_3d4a22d692fb49deadea9778887b5774~mv2.png-3.avif" alt="Birthday Party">
+        </section>
+        <section class="disc">
+          <div class="media">
+            <img class="socials" src="1384063.png" alt="Social icon">
+            <img class="socials" src="yelp-logo-png_seeklogo-423721.png" alt="Yelp">
+            <img class="socials" src="facebook-logo-2019.png" alt="Facebook">
+          </div>
+          <ul>
+            <li><button id="email">Email us</button></li>
+            <li><button id="footer">Contact Us</button></li>
+            <li><button id="footer">559.251.5533</button></li>
+            <li><button id="footer">1944 N. Winery Avenue, Fresno, CA 93703</button></li>
+          </ul>
+          <div class="hours">
+            <ul>
+              <li><strong>Hours</strong></li>
+              <li>Saturday & Sunday: 9am-2pm</li>
+              <li>Monday: 9am-2pm</li>
+              <li>Tuesday: 9am-2pm</li>
+              <li>Wednesday: 9am-2pm</li>
+              <li>Thursday: 9am-2pm</li>
+              <li>Friday: 9am-2pm</li>
+            </ul>
+          </div>
+          <h6>Hands-On Exploration · Science Museum · Historical Place</h6>
+          <p>© 2025 by The Discovery Center</p>
+        </section>
+    </main>
+</body>
 </html>
-
-
-
-
-
