@@ -1,0 +1,648 @@
+
+
+
+
+body{
+background-color: #f1f1f1;
+background-image: radial-gradient(#000000 0.5px, #f1f1f1 0.5px);
+background-size: 10px 10px;
+
+}
+
+p{
+  font-size: 18px;
+}
+.logo{
+
+width:350px;
+height: 350px;
+display:flex;
+justify-content: center;
+align-content: center;
+margin-left: 530px;
+margin-right: 0,auto;
+
+}
+
+
+h1{
+ font-family: 'Romero', sans-serif;    
+ font-size: 50px;  
+ margin-top:80px;
+ display: flex;
+justify-content: center;                                                                         
+color: black ;
+
+}
+
+
+
+
+.main{
+
+margin-left: 250px;
+font-family: 'Roboto Condensed', sans-serif; 
+text-align: center;
+color:ivory;
+background: crimson;
+border-radius: 2em;
+padding:1em;
+max-width:60%;
+margin-top:80px;
+
+h2{
+ font-size: 50px; 
+}
+p{
+margin-top: 5px;
+}
+
+
+}
+
+
+
+
+
+
+.one{
+  background: ;
+  color:  black;
+  padding: .5em;
+  border-radius: 2em;
+  max-width:40%;
+  margin-left:90px;
+  margin-top:-1900px;
+  display:flex;
+  justify-content: center;
+
+
+
+
+
+.info{
+  display:flex;
+  flex-direction:column;
+  align-content:center;
+  gap:-20px;
+  text-align:center;
+  font-family: 'Roboto Condensed', sans-serif; 
+  max-width:70%;
+
+
+
+  h3{
+ font-size: 40px; 
+ color: crimson;
+  
+}
+p{
+  font-size: 18px;
+}
+
+span{
+color: crimson;
+}
+
+
+.events{
+  width: 80%;
+  height: 65%;
+  margin-top: 400px;
+  border-radius: 2em;
+}
+
+
+
+}
+
+
+
+
+
+
+}
+
+
+
+
+ul{
+  list-style: none;
+
+}
+
+
+
+
+.pics{
+  display:flex;
+align-self: space-between;
+margin-left:700px;
+max-width: 100%;
+margin-top:130px;
+border-radius: 2em;
+
+
+
+#mybutton3{
+
+ font-family: 'Roboto Condensed', sans-serif;                                               
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease; /* smooth transition */
+  text-decoration: none;
+text-decoration-style: wavy;
+background:transparent;
+
+.flyers{
+  width: 50%;
+  height: 85%;
+  border-radius: 2em;
+
+
+
+}
+}
+
+
+
+
+
+#mybutton3:hover {
+  background-color:none;
+  color: ivory;
+  transform: scale(1.1);
+}
+
+}
+
+
+.birthday{
+width: 30%;
+height: 60%;
+margin-top: 100px;
+margin-left: 500px;
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+.BdayBubble{
+padding: 2em;
+background-color:black ;
+border-radius: 2em;
+max-height: 200px;
+max-width: 70%;
+margin-top: 150px;
+justify-content: center;
+margin-left: 150px;
+font-family: 'Roboto Condensed', sans-serif;
+ font-size: 30px;
+ color: ivory;
+ text-align: center;
+
+
+
+
+
+
+}
+.BdayBubble1{
+display:flex;
+flex-direction: column;
+margin: 20px;
+margin-top:-70px;
+.banner{
+
+  width: 20%;
+  height: 65%;
+  margin-bottom: 20px;
+}
+
+}
+.BdayBubbleT{
+ align-self: center;
+ font-family: 'Roboto Condensed', sans-serif;
+ font-size: 30px;
+ color: ivory;
+ text-align: center;
+}
+.BdayBubbleP{
+align-self: center;
+ font-family: 'Roboto Condensed', sans-serif;
+ font-size: 18px;
+ font-weight: bold;
+ max-width: 600px;
+  color: ivory;
+ text-align: center;
+}
+.Rbutton{
+display: flex;
+justify-content: center;
+margin-left: 620px;
+margin-top: 50px;
+padding: 1em;
+background-color: crimson;
+border-radius: 2em;
+max-height: 50px;
+max-width: 200px;
+filter: drop-shadow(4px 4px black);
+#reserve{
+
+ font-family: 'Roboto Condensed', sans-serif;                                               
+  border: none;
+  border-radius: 12px;
+  background-color: crimson;
+  color: ivory;
+  cursor: pointer;
+  transition: all 0.3s ease; /* smooth transition */
+  text-decoration: none;
+text-decoration-style: wavy;
+background:transparent;
+font-size: 20px;
+
+}
+
+
+
+
+
+#reserve:hover {
+  background-color:none;
+  color: crimson;
+  transform: scale(1.1);
+}
+}
+.RbuttonT{
+justify-content: center;
+ font-family: 'Roboto Condensed', sans-serif;
+ font-size: 17px;
+ margin: 2px:;
+ text-decoration: none;
+}
+.P1{
+display: flex;
+justify-content: center;
+margin-top: 20px;
+}
+.P2{
+display: flex;
+flex-direction: column;
+margin-top: 20px;
+margin-left:20px ;
+}
+.Policy1B{
+font-family:'Roboto Condensed', sans-serif;
+font-weight: bold;
+ font-size: 20px;
+ color: crimson;
+ margin-top: 30px;
+}
+.Policy1BA{
+font-family: 'Roboto Condensed', sans-serif;
+font-weight: bold;
+ font-size: 20px;
+ 
+}
+.Info1{
+display: flex;
+justify-content: space-between;
+}
+.Info1A{
+padding: 2em;
+background: darkcyan;
+color:ivory;
+border-radius: 2em;
+max-width: 500px;
+max-height: 300px;
+margin: 30px;
+
+}
+.Info1T{
+font-family: 'Roboto Condensed', sans-serif;
+font-weight: bold;
+ font-size: 40px;
+}
+.Info1B{
+font-family: 'Roboto Condensed', sans-serif;
+ font-size: 17px;
+ border-radius: 2em;
+ margin-top: 30px;
+}
+.Info1P{
+margin: 30px;
+border-radius: 2em;
+}
+
+.Chart{
+display: flex;
+justify-content:center;
+margin: 30px;
+}
+
+.animals{
+
+  border-radius: 2em;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+nav {
+
+                                                
+  &.primary-navigation {
+    margin: 0 auto;
+    display: block;
+  
+    padding: 120px 0 0 0;  
+    text-align: center;
+    font-size: 16px;
+  margin-right: 90px;
+  margin-top: 40px;
+
+    ul li {
+
+      list-style: none;
+      margin: 0 auto;
+      display: inline-block;
+      padding: 0 30px;
+      position: relative;
+      text-decoration: none;
+      text-align: center;
+    }
+
+    li a {
+      color: black;
+    }
+
+    li a:hover {
+      color: teal;
+    }
+
+    li:hover {
+      cursor: pointer;
+    }
+
+    ul li ul {
+      visibility: hidden;
+      opacity: 0;
+      position: absolute;
+padding-left: 0;
+      left: 0;
+      display: none;
+      background: white;
+    }
+
+    ul li:hover > ul,
+    ul li ul:hover {
+      visibility: visible;
+      opacity: 1;
+      display: block;
+      min-width: 250px;
+      text-align: left;
+      padding-top: 20px;
+      box-shadow: 0px 3px 5px -1px #ccc;
+    }
+
+    ul li ul li {
+      clear: both;
+      width: 100%;
+      text-align: left;
+      margin-bottom: 20px;
+      border-style: none;
+    }
+
+    ul li ul li a:hover {
+      padding-left: 10px;
+      border-left: 2px solid crimson;
+      transition: all 0.3s ease;
+    }
+  }
+}
+
+a {
+	font-family: 'Roboto Condensed', sans-serif;
+	font-size: 20px;
+	
+
+    text-decoration: none;
+
+    &:hover {
+        color: gold;
+    }
+ 
+}
+
+ ul li ul li a { transition: all 0.5s ease; }
+
+
+
+
+.disc{
+  background-color:black;
+  color:ivory;
+  padding:3em;
+  margin-top:150px;
+  max-height: 80%;
+ font-family: 'Roboto Condensed', sans-serif;   
+
+ul{
+
+  list-style: none;
+
+
+}
+
+.explore{
+  list-style: none;
+ul{
+  list-style: none;
+}
+}
+
+
+
+
+
+
+
+
+
+.disc{
+  background-color:black;
+  color:ivory;
+  padding:3em;
+  margin-top:150px;
+  max-height: 80%;
+ font-family: 'Roboto Condensed', sans-serif;   
+
+ul{
+
+  list-style: none;
+
+
+}
+
+.explore{
+  list-style: none;
+ul{
+  list-style: none;
+}
+}
+
+h6{
+  color: ivory;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  text-align: center;
+}
+
+
+p{
+   display: flex;
+  justify-content: center;
+}
+}
+
+
+
+
+
+
+
+
+#footer{
+  padding: .5em;
+  font-size: 1.2rem;
+  background-color: transparent;
+ font-family: 'Roboto Condensed', sans-serif;                                               
+  color: ivory;
+  font-size: 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease; /* smooth transition */
+  text-decoration: none;
+text-decoration-style: wavy;
+}
+
+#footer:hover {
+  background-color:none;
+  color: crimson;
+  transform: scale(1.1);
+}
+
+
+#email{
+  padding: .5em;
+font-size: 20px;
+  background-color: crimson;
+ font-family: 'Roboto Condensed', sans-serif;                                               
+  color: ivory;
+  border-radius: 2em;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease; /* smooth transition */
+  text-decoration: none;
+text-decoration-style: wavy;
+}
+
+#email:hover {
+  background-color:none;
+  color: skyblue;
+  transform: scale(1.1);
+}
+
+
+
+.hours{
+  display: flex;
+  justify-content: flex-start;
+color:ivory;
+text-align: left;
+background-color: crimson;
+  max-width:80%;
+  margin-top:6px;
+  padding: 1em;
+  border-radius: 2em;
+  font-family: 'Roboto Condensed', sans-serif;
+  font-size: 20px;
+  h7{
+  color: ivory;
+  font-size: 30px;
+  font-family: 'Romero', sans-serif; 
+  margin-top: 40px;
+}
+
+}
+
+
+.media{
+  display:flex;
+flex-direction:row-reverse;
+margin-right:80px;
+gap:15px;
+
+.socials{
+  width: 40px;
+  height:40px;
+max-width: 20%;
+
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
